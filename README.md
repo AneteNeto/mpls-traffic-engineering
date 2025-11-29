@@ -42,11 +42,8 @@ The lab uses a multi-router MPLS core with edge networks and end-to-end connecti
 - MPLS enabled in the provider core  
 - OSPF providing IP reachability between all nodes  
 
-The topology diagram is available as:
 
 ```text
-topology/mpls-topology.png
-
 ## Lab Setup
 Prerequisites
 
